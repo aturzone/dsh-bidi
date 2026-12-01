@@ -1,0 +1,50 @@
+{
+  "name": "@aturzone/dsh-bidi",
+  "version": "0.1.0",
+  "description": "Per-block bidirectional text direction for DeepSeek Harness chat messages: Persian, Arabic, and Hebrew prose read right-to-left, code stays left-to-right",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "docs/*.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-0 <0.3.0"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "bidi",
+    "bidirectional",
+    "rtl",
+    "dir-auto",
+    "persian",
+    "farsi",
+    "arabic",
+    "hebrew"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aturzone/dsh-bidi.git"
+  }
+}
